@@ -1,0 +1,113 @@
+[
+  {
+    "id": "940x.ms",
+    "platform": "Instagram",
+    "timestamp": "2025-08-31T15:17:19",
+    "username": "@fastdrops_24x7",
+    "details": [
+      "Matched phrase: 'position drop'",
+      "Keyword proximity: 'xan' within 5 tokens of 'dm'"
+    ],
+    "risk": "High"
+  },
+  {
+    "id": "741a.xy",
+    "platform": "Telegram",
+    "timestamp": "2025-08-31T14:45:12",
+    "username": "@pharma_connect",
+    "details": [
+      "Matched phrase: 'shipment ready'",
+      "Suspicious payment terms mentioned: 'crypto only'"
+    ],
+    "risk": "Medium"
+  },
+  {
+    "id": "382b.zz",
+    "platform": "WhatsApp",
+    "timestamp": "2025-08-31T13:22:36",
+    "username": "+91-987-654-3210",
+    "details": [
+      "Multiple short-lived conversations detected",
+      "Geographic inconsistency in user profile"
+    ],
+    "risk": "Low"
+  },
+  {
+    "id": "c98v.bn",
+    "platform": "Facebook",
+    "timestamp": "2025-08-31T12:05:00",
+    "username": "Speedy Gonzales",
+    "details": [
+      "Use of known drug slang: 'snow cones'",
+      "Transaction-related language detected"
+    ],
+    "risk": "High"
+  },
+  {
+    "id": "p02i.uy",
+    "platform": "Signal",
+    "timestamp": "2025-08-31T11:58:21",
+    "username": "+44-20-7946-0958",
+    "details": [
+      "User is part of a flagged public group",
+      "Repeated use of pricing terms"
+    ],
+    "risk": "Medium"
+  },
+  {
+    "id": "a45f.gh",
+    "platform": "Telegram",
+    "timestamp": "2025-08-31T10:15:45",
+    "username": "@candy_shop_global",
+    "details": [
+      "Image detected containing pill-like objects",
+      "Mention of 'bulk orders' and 'discreet shipping'"
+    ],
+    "risk": "High"
+  },
+  {
+    "id": "z12m.op",
+    "platform": "Instagram",
+    "timestamp": "2025-08-30T22:30:10",
+    "username": "@night_crawlerz",
+    "details": [
+      "Use of evasive language patterns",
+      "Link to a suspicious external marketplace found"
+    ],
+    "risk": "Medium"
+  },
+  {
+    "id": "l33t.qw",
+    "platform": "WhatsApp",
+    "timestamp": "2025-08-30T19:01:55",
+    "username": "+91-998-877-6655",
+    "details": [
+      "Sudden increase in message frequency",
+      "Low profile completeness"
+    ],
+    "risk": "Low"
+  },
+  {
+    "id": "v67n.ik",
+    "platform": "Facebook",
+    "timestamp": "2025-08-30T17:45:00",
+    "username": "Med Supplies",
+    "details": [
+      "Matched phrase: 'no prescription needed'",
+      "Multiple posts with similar suspicious wording"
+    ],
+    "risk": "High"
+  },
+  {
+    "id": "h9j1.rt",
+    "platform": "Telegram",
+    "timestamp": "2025-08-30T15:11:23",
+    "username": "TheAlchemist",
+    "details": [
+      "Discussion of chemical precursors detected",
+      "Mention of untraceable communication methods"
+    ],
+    "risk": "Medium"
+  }
+]
+
